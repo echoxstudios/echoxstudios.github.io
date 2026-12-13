@@ -1,0 +1,16 @@
+{
+  "open": false,
+  "currency": "EUR",
+  "categories": [
+    { "id": "mugs", "name": "Mugs" },
+    { "id": "t-shirts", "name": "T-shirts" },
+    { "id": "kids", "name": "Kids" },
+    { "id": "hoodies", "name": "Hoodies" },
+    { "id": "posters", "name": "Posters" },
+    { "id": "stickers", "name": "Stickers" },
+    { "id": "bags", "name": "Bags" },
+    { "id": "plush", "name": "Plush" },
+    { "id": "books", "name": "Books" }
+  ],
+  "products": []
+}
